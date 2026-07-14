@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<title>Šifra</title>
+
+<style>
+body{
+font-family:Arial;
+text-align:center;
+margin-top:100px;
+background:#f5f5f5;
+}
+
+input{
+font-size:22px;
+padding:10px;
+width:120px;
+text-align:center;
+}
+
+button{
+margin-top:15px;
+padding:10px 25px;
+font-size:18px;
+cursor:pointer;
+}
+
+#vysledek{
+margin-top:30px;
+font-size:26px;
+font-weight:bold;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>🔐 Zadej tříciferný kód</h1>
+
+<input id="kod" maxlength="3">
+
+<br>
+
+<button onclick="zkontroluj()">Ověřit</button>
+
+<div id="vysledek"></div>
+
+<script>
+
+function zkontroluj(){
+
+let kod=document.getElementById("kod").value;
+
+if(kod=="537"){
+
+document.getElementById("vysledek").innerHTML="✅ Heslo:<br><br><b>SLADKÉ MLSÁNÍ</b>";
+
+}
+
+else{
+
+document.getElementById("vysledek").innerHTML="❌ Nesprávný kód.";
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
